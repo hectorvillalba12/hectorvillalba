@@ -82,7 +82,28 @@ body {
 }
 
 /* ===== Sobre mí ===== */
-.avatar-badge i { font-size: 9rem; color: var(--accent); }
+.avatar-badge {
+    width: 260px;
+    height: 260px;
+    margin: 0 auto;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(135deg, var(--accent), #6366f1);
+    box-shadow: 0 0 40px rgba(45, 212, 191, .25);
+}
+.avatar-badge img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+    border: 4px solid var(--bg-card, #0d1117);
+    display: block;
+}
+
+@media (max-width: 576px) {
+    .avatar-badge { width: 200px; height: 200px; }
+}
 .stats h3 { font-weight: 800; font-size: 2.5rem; }
 
 /* ===== Tecnologías ===== */

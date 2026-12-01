@@ -78,8 +78,8 @@
             <div class="row mt-5 align-items-center">
                 <div class="col-md-4 text-center mb-4">
                     <div class="avatar-badge">
-                        <i class="bi bi-person-circle"></i>
-                    </div>
+                        <img src="/assets/img/perfil.jpg" alt="Héctor Villalba" loading="lazy">
+    <                </div>
                 </div>
                 <div class="col-md-8">
                     <p class="fs-5">
