@@ -79,7 +79,7 @@
                 <div class="col-md-4 text-center mb-4">
                     <div class="avatar-badge">
                         <img src="/assets/img/perfil.jpg" alt="Héctor Villalba" loading="lazy">
-    <               </div>
+                    </div>
                 </div>
                 <div class="col-md-8">
                     <p class="fs-5">
