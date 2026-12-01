@@ -57,13 +57,22 @@ const counterObserver = new IntersectionObserver((entries) => {
 counters.forEach(c => counterObserver.observe(c));
 
 // ===== 3. Proyectos renderizados dinámicamente =====
-// ===== 3. Proyectos renderizados dinámicamente =====
 const proyectos = [
     {
         imagen: "/assets/img/gamastore.png",
         titulo: "Gamastore",
-        descripcion: "Sistema de gestión para local de calzados que ayuda a automatizar e integrar los procesos operativos de una tienda de calzados mediante la implementación de un software de gestión que incluya el control de inventario, la gestión de la venta, la generación de reportes, la gestión de clientes y la administración de promociones, con el fin de mejorar la eficiencia interna, optimizar la experiencia del cliente y apoyar la toma de decisiones estratégicas.",
-        tags: ["PHP", "JavaScript", "CSS", "HTML", "Bootstrap"],
+        descripcion: "Sistema web de gestión integral para zapaterías que centraliza la operación diaria del local: inventario, ventas, caja, clientes, proveedores y promociones. Incluye reportes con gráficos y un panel con roles y permisos por perfil para apoyar la toma de decisiones.",
+        funciones: [
+            "Inventario con alertas de stock",
+            "Ventas con pagos combinados",
+            "Control de caja y arqueo",
+            "Promociones por % o monto fijo",
+            "Clientes y proveedores",
+            "Reportes exportables a PDF y Excel",
+            "Roles y permisos por perfil",
+            "Auditoría de acciones"
+        ],
+        tags: ["PHP", "MySQL", "JavaScript", "HTML", "CSS", "Bootstrap"],
         repo: "https://github.com/hectorvillalba12/GAMASTORE"
     }
 ];
@@ -80,6 +89,9 @@ if (grid) {
                     <h5>${p.titulo}</h5>
                     <div class="project-tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
                     <p>${p.descripcion}</p>
+                    <ul class="project-features">
+                        ${p.funciones.map(f => `<li><i class="bi bi-check2-circle"></i> ${f}</li>`).join('')}
+                    </ul>
                     <div class="project-links">
                         <a href="${p.repo}" target="_blank" rel="noopener"><i class="bi bi-github"></i> Ver código en GitHub</a>
                     </div>
@@ -87,17 +99,6 @@ if (grid) {
             </div>
         </div>
     `).join('');
-}
-// ===== 4. Validación del formulario de contacto (Bootstrap) =====
-const form = document.getElementById('contactForm');
-if (form) {
-    form.addEventListener('submit', (e) => {
-        if (!form.checkValidity()) {
-            e.preventDefault();
-            e.stopPropagation();
-        }
-        form.classList.add('was-validated');
-    });
 }
 
 // ===== 5. Navbar: cerrar menú móvil al hacer click =====
