@@ -57,77 +57,37 @@ const counterObserver = new IntersectionObserver((entries) => {
 counters.forEach(c => counterObserver.observe(c));
 
 // ===== 3. Proyectos renderizados dinámicamente =====
+// ===== 3. Proyectos renderizados dinámicamente =====
 const proyectos = [
     {
-        icon: "bi-graph-up-arrow",
-        titulo: "Dashboard de Análisis de Ventas",
-        descripcion: "API en FastAPI + PostgreSQL que procesa datos de ventas y genera reportes con KPIs en tiempo real.",
-        tags: ["FastAPI", "PostgreSQL", "Pandas", "Docker"],
-        repo: "#",
-        demo: "#"
-    },
-    {
-        icon: "bi-shop",
-        titulo: "E-commerce Backend",
-        descripcion: "Backend completo con Django REST Framework: autenticación JWT, carrito, pagos y panel de administración.",
-        tags: ["Django", "Django REST", "MySQL", "JWT"],
-        repo: "#",
-        demo: "#"
-    },
-    {
-        icon: "bi-cloud-upload",
-        titulo: "API de Gestión Documental",
-        descripcion: "Microservicio en FastAPI con Docker para subir, clasificar y buscar documentos con metadatos.",
-        tags: ["FastAPI", "Docker", "Linux", "PostgreSQL"],
-        repo: "#",
-        demo: "#"
-    },
-    {
-        icon: "bi-filetype-php",
-        titulo: "Sistema de Inventario (PHP)",
-        descripcion: "Sistema web de inventario con PHP nativo y MySQL: CRUD completo, reportes en PDF y roles de usuario.",
-        tags: ["PHP", "MySQL", "Bootstrap", "JavaScript"],
-        repo: "#",
-        demo: "#"
-    },
-    {
-        icon: "bi-clipboard-data",
-        titulo: "ETL de Datos Climáticos",
-        descripcion: "Pipeline ETL en Python que extrae datos de APIs públicas, los limpia y los carga en PostgreSQL para análisis.",
-        tags: ["Python", "ETL", "PostgreSQL", "APIs"],
-        repo: "#",
-        demo: "#"
-    },
-    {
-        icon: "bi bi-shield-check".split(" ")[1],
-        titulo: "Landing Page Corporativa",
-        descripcion: "Sitio corporativo responsive con Bootstrap, formulario de contacto dinámico y optimización básica SEO.",
-        tags: ["HTML", "CSS", "Bootstrap", "JavaScript"],
-        repo: "#",
-        demo: "#"
+        imagen: "/assets/img/gamastore.png",
+        titulo: "Gamastore",
+        descripcion: "Sistema de gestión para local de calzados que ayuda a automatizar e integrar los procesos operativos de una tienda de calzados mediante la implementación de un software de gestión que incluya el control de inventario, la gestión de la venta, la generación de reportes, la gestión de clientes y la administración de promociones, con el fin de mejorar la eficiencia interna, optimizar la experiencia del cliente y apoyar la toma de decisiones estratégicas.",
+        tags: ["PHP", "JavaScript", "CSS", "HTML", "Bootstrap"],
+        repo: "https://github.com/hectorvillalba12/GAMASTORE"
     }
 ];
 
 const grid = document.getElementById('projects-grid');
 if (grid) {
     grid.innerHTML = proyectos.map(p => `
-        <div class="col-md-6 col-lg-4">
+        <div class="col-md-10 col-lg-7">
             <div class="project-card">
-                <div class="project-icon"><i class="bi ${p.icon}"></i></div>
+                <div class="project-image">
+                    <img src="${p.imagen}" alt="Captura de ${p.titulo}" loading="lazy">
+                </div>
                 <div class="card-body">
                     <h5>${p.titulo}</h5>
                     <div class="project-tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
                     <p>${p.descripcion}</p>
                     <div class="project-links">
-                        <a href="${p.repo}" target="_blank"><i class="bi bi-github"></i> Código</a>
-                        <a href="${p.demo}" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+                        <a href="${p.repo}" target="_blank" rel="noopener"><i class="bi bi-github"></i> Ver código en GitHub</a>
                     </div>
                 </div>
             </div>
         </div>
     `).join('');
 }
-
 // ===== 4. Validación del formulario de contacto (Bootstrap) =====
 const form = document.getElementById('contactForm');
 if (form) {

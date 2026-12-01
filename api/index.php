@@ -96,7 +96,7 @@
                     </p>
                     <div class="row mt-4 text-center stats">
                         <div class="col-4">
-                            <h3 class="counter text-accent" data-target="15">0</h3>
+                            <h3 class="counter text-accent" data-target="1">0</h3>
                             <small class="text-muted">Proyectos</small>
                         </div>
                         <div class="col-4">
@@ -184,7 +184,7 @@
             <h2 class="section-title"><span class="text-accent">&lt;/</span> Proyectos <span class="text-accent">&gt;</span></h2>
             <p class="text-center text-muted mb-5">Una selección de lo que he construido</p>
 
-            <div class="row g-4" id="projects-grid">
+            <div class="row g-4 justify-content-center" id="projects-grid">
                 <!-- Los proyectos se cargan con JavaScript desde assets/js/script.js -->
             </div>
         </div>
